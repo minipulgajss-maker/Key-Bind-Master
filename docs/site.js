@@ -1,6 +1,6 @@
-import { startAuth } from './auth.js?v=1795620603';
-import { startLiquidGlass } from './glass.js?v=1795620603';
-import { startLanguage } from './i18n.js?v=1795620603';
+import { startAuth } from './auth.js?v=1796060000';
+import { startLiquidGlass } from './glass.js?v=1796060000';
+import { startLanguage } from './i18n.js?v=1796060000';
 
 let versionLine = '';
 

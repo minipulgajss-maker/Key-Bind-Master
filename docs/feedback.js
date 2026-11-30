@@ -1,5 +1,6 @@
-import { signIn, signOut, startAuth, token } from './auth.js?v=1795467444';
-import { currentLanguage, startLanguage, text } from './i18n.js?v=1795467444';
+import { signIn, signOut, startAuth, token } from './auth.js?v=1796060000';
+import { currentLanguage, startLanguage, text } from './i18n.js?v=1796060000';
+import { startLiquidGlass } from './glass.js?v=1796060000';
 
 const ENDPOINT = 'https://keybind-invites.minipulgajss.workers.dev/v1/feedback';
 const MIN = 10;
@@ -150,3 +151,4 @@ document.addEventListener('kbm-language', () => {
 
 startLanguage();
 startAuth();
+startLiquidGlass();
