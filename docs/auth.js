@@ -37,7 +37,7 @@ function readHash() {
   session.set(KEY, JSON.stringify({ token: fresh, until: Date.now() + Number(params.get('expires_in') ?? 0) * 1000 }));
   const back = session.get(RETURN_KEY);
   session.drop(RETURN_KEY);
-  if (back && back !== location.pathname) location.replace(back);
+  if (back && /^\/(?!\/)[\w\-./]*$/.test(back) && back !== location.pathname) location.replace(back);
 }
 
 export function token() {
